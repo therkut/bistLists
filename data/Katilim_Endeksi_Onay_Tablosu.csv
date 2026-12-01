@@ -514,7 +514,7 @@ SDTTR,Katılım Endeksine Uygundur,SDT Uzay,Savunma,148622922,2022-12-29,
 SEGMN,Katılım Endeksine Uygundur,Seğmen Gıda,Gıda,171749417,,2024-06-23
 SEGYO,Katılım Endeksine Uygun Değildir,Şeker GYO,GYO,138768413,2022-06-07,2022-06-07
 SEKFK,Katılım Endeksine Uygun Değildir,Şeker Finansal Kiralama A.Ş,Fin.Kiralama ve Faktoring,64304830,2004-07-15,2004-07-21
-SEKUR,Katılım Endeksine Uygundur,Sekuro Plastik,Kimyasal Ürün,64308939,2013-10-02,2013-10-07
+SEKUR,Katılım Endeksine Uygun Değildir,Sekuro Plastik,Kimyasal Ürün,64308939,2013-10-02,2013-10-07
 SELEC,Katılım Endeksine Uygundur,Selçuk Ecza Deposu,Sağlık ve İlaç,6498791,2006-04-21,
 SELVA,Katılım Endeksine Uygundur,Selva Gıda,Gıda,124598722,2021-06-18,
 SERNT,Katılım Endeksine Uygun Değildir,Seranit Granit,İnşaat Malzemeleri,181989829,2025-02-04,
@@ -554,7 +554,6 @@ TCKRC,Katılım Endeksine Uygundur,Kıraç Galvaniz,Diğer,174106474,2024-08-15,
 TDGYO,Katılım Endeksine Uygun Değildir,Trend GYO,GYO,64310392,2018-02-16,2018-02-23
 TEHOL,Katılım Endeksine Uygun Değildir,Tera Holding,Holdingler,64304012,,1992-10-10
 TEKTU,Katılım Endeksine Uygun Değildir,Tek-Art Turizm,Turizm,64304015,2000-08-03,2000-08-10
-TERA,Katılım Endeksine Uygun Değildir,Tera Yatırım,Aracı Kurumlar,61871287,2022-12-16,2022-12-22
 TEZOL,Katılım Endeksine Uygundur,Europap Tezol,Kağıt Ürünleri,126742228,2021-09-10,2021-09-15
 TGSAS,Katılım Endeksine Uygundur,TGS Dış Ticaret,Pazarlama,64308462,2012-05-31,
 THYAO,Katılım Endeksine Uygun Değildir,Türk Hava Yolları,Havayolları ve Hizm.,6495582,1990-12-20,
@@ -578,7 +577,7 @@ TSKB,Katılım Endeksine Uygun Değildir,TSKB,Bankacılık,6493650,1986-04-10,19
 TSPOR,Katılım Endeksine Uygun Değildir,Trabzonspor A.Ş,Spor,64304816,2005-04-10,2005-04-10
 TTKOM,Katılım Endeksine Uygun Değildir,Türk Telekom,İletişim,6500204,2008-05-09,2008-05-15
 TTRAK,Katılım Endeksine Uygun Değildir,Türk Traktör,Otomotiv,6497303,2004-06-03,2004-06-04
-TUCLK,Katılım Endeksine Uygundur,Tuğçelik Alüminyum ve Metal,Otomotiv Parçası,64309147,2014-06-12,2014-06-16
+TUCLK,Katılım Endeksine Uygun Değildir,Tuğçelik Alüminyum ve Metal,Otomotiv Parçası,64309147,2014-06-12,2014-06-16
 TUKAS,Katılım Endeksine Uygun Değildir,Tukaş,Gıda,64303011,1994-11-22,
 TUPRS,Katılım Endeksine Uygundur,Tüpraş,Petrol,6493639,1991-05-30,
 TUREX,Katılım Endeksine Uygundur,Tureks Tur.Taşımacılık,Ulaştırma-Lojistik,121299605,2021-04-02,
